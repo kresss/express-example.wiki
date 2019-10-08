@@ -10,7 +10,6 @@ Toolchain
  - Node.js & NPM
  - Express
  - Mocha
- - NYC
 
 Heroku
  - Web Hosting
